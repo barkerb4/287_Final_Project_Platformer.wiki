@@ -1,1 +1,3 @@
 The project that was created was a basic 2-D platformer game implemented into Verilog. The objective of the game is to navigate the pixel from the initial position to the top of the map by jumping between platforms. The game is complete when the pixel lands on the desired goal platform, represented by a yellow platform. The system is designed in that if the pixel moves off a platform, it will descend until it lands on a platform or reaching the bottom boundary of the game where you will have to restart the level.
+
+This project was not completed to our desire. we implemented most parts of the design but were not able to complete the 2-D platformer game.
